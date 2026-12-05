@@ -1,144 +1,177 @@
-# ✦ LoanLens
-  ### Understand Every Clause. Protect Every Decision.
+<div align="center">
 
-<p align="center">
-  <strong>AI-Powered Financial & Legal Contract Analyzer</strong>
-</p>
+<img src="assets/hero.svg" alt="LoanLens: understand every clause, protect every decision" width="100%"/>
 
-<p align="center">
-  Turning complex financial agreements into simple, transparent, and actionable insights.
-</p>
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=A78BFA&center=true&vCenter=true&width=760&height=44&lines=Understand+every+clause.;Spot+hidden+fees+before+they+spot+you.;Turn+legalese+into+plain+English.;Walk+into+the+bank+with+the+right+questions." alt="Typing animation" />
+</a>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Platform-React%20Native-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
-  <img src="https://img.shields.io/badge/Framework-Expo-000020?style=for-the-badge&logo=expo" />
-  <img src="https://img.shields.io/badge/AI-Powered-8B5CF6?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Status-Hackathon%20Project-22C55E?style=for-the-badge" />
-</p>
+<br/>
 
----
+<img src="https://img.shields.io/badge/React%20Native-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
+<img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+<img src="https://img.shields.io/badge/AI--Assisted-8B5CF6?style=for-the-badge&logo=sparkles&logoColor=white" />
+<img src="https://img.shields.io/badge/Hackathon-Project-22C55E?style=for-the-badge" />
+<img src="https://img.shields.io/badge/UI-Dark%20Fintech-0B0B1A?style=for-the-badge" />
 
-## 🚀 About LoanLens
+<br/><br/>
 
-**LoanLens** is an AI-powered financial and legal document analyzer designed to make complicated agreements understandable for everyone.
+**[About](#-about)** &nbsp;•&nbsp;
+**[How it works](#-how-it-works)** &nbsp;•&nbsp;
+**[See it in action](#-see-it-in-action)** &nbsp;•&nbsp;
+**[Features](#-features)** &nbsp;•&nbsp;
+**[Quick start](#-quick-start)** &nbsp;•&nbsp;
+**[Roadmap](#-roadmap)**
 
-Loan agreements, insurance policies, credit card terms, and financial contracts often contain hidden charges, confusing legal terminology, and conditions that borrowers may overlook.
+</div>
 
-LoanLens bridges this gap by transforming complex contract language into easy-to-understand explanations, identifying potentially risky clauses, and generating smart questions users should consider before signing.
+<img src="assets/divider.svg" width="100%" alt=""/>
 
-**Our mission is simple: Make financial decisions more transparent, one clause at a time.**
+## 🚀 About
 
----
+**LoanLens** is an AI-assisted financial and legal document analyzer that makes complicated agreements understandable for everyone.
 
-## ✨ Key Features
+Loan agreements, insurance policies and credit card terms hide charges, penalties and conditions in dense legal language. LoanLens translates that language into plain English, flags the clauses worth a second look, and generates the questions you should ask **before** you sign.
 
-### 📄 1. Smart Document Analysis
-- Upload PDF documents and contract images.
-- Paste contract text directly.
-- Choose from sample document templates.
-- One-tap AI-powered contract analysis.
-- Supports different financial and legal document categories.
+> **Our mission:** make financial decisions more transparent, one clause at a time.
 
-### ⚡ 2. Intelligent AI Scanning
-- Animated document scanning experience.
-- Dynamic analysis progress indicators.
-- Multi-stage document evaluation.
-- Clause identification and risk assessment.
+<br/>
 
-### 💡 3. Explain It Simply
-**No Jargon. Just Clarity.**
+## 🧠 How it works
 
-Convert complicated legal terminology into simple, understandable language.
+<div align="center">
+  <img src="assets/pipeline.svg" alt="Upload, Analyze, Understand, Evaluate, Prepare" width="100%"/>
+</div>
 
-| Contract Clause | What LoanLens Explains |
+<br/>
+
+## 🎬 See it in action
+
+<div align="center">
+  <img src="assets/demo.svg" alt="A legal clause translated into plain English with a risk label" width="100%"/>
+</div>
+
+<br/>
+
+<img src="assets/divider.svg" width="100%" alt=""/>
+
+## ✨ Features
+
+<details open>
+<summary><b>📄 Smart Document Analysis</b></summary>
+
+<br/>
+
+- Upload PDFs and contract images
+- Paste contract text directly
+- Start from built-in sample document templates
+- One-tap analysis across financial and legal document categories
+
+</details>
+
+<details open>
+<summary><b>⚡ Intelligent AI Scanning</b></summary>
+
+<br/>
+
+- Animated document scanning experience
+- Live, multi-stage progress indicators
+- Clause identification and risk assessment
+
+</details>
+
+<details open>
+<summary><b>💡 Explain It Simply: no jargon, just clarity</b></summary>
+
+<br/>
+
+| Contract clause | What LoanLens explains |
 |---|---|
-| Late Payment Penalty | Understand additional interest and penalties. |
-| Auto-Renewal | Discover renewal conditions and notice periods. |
-| Processing Fees | Understand upfront deductions and refund conditions. |
+| Late payment penalty | Additional interest and penalties, in real numbers |
+| Auto-renewal | Renewal conditions and notice periods |
+| Processing fees | Upfront deductions and refund conditions |
 
-**LoanLens Insight:** Get practical points to consider when discussing contract terms with a lender or service provider.
+**LoanLens Insight:** practical talking points for your conversation with the lender or provider.
 
-### 📋 4. Ask Before You Sign
-- AI-generated questions to ask before signing.
-- Interactive checklist with completion tracking.
-- Copy individual questions.
-- Export advice as PDF.
-- Share important contract insights.
+</details>
 
-### 📊 5. Analysis History
-- View previously analyzed documents.
-- Track document risk scores.
-- Search analysis history.
-- Filter documents by risk category.
-- Revisit previous clause explanations.
+<details open>
+<summary><b>📋 Ask Before You Sign</b></summary>
 
-### ⚙️ 6. Profile & Security
-- User profile and subscription overview.
-- Security and privacy settings.
-- Document cache management.
-- Configurable data-retention preferences.
-- AI model information.
+<br/>
 
----
+- AI-generated questions tailored to the document
+- Interactive checklist with completion tracking
+- Copy individual questions, export advice as PDF, share key insights
 
-## 🧠 How LoanLens Works
+</details>
 
-<p align="center">
-  <strong>Upload → Analyze → Understand → Evaluate → Decide</strong>
-</p>
+<details>
+<summary><b>📊 Analysis History</b></summary>
 
-| Step | Process | Description |
-|---|---|---|
-| 01 | 📤 Upload | Upload a contract or paste its text. |
-| 02 | 🔍 Analyze | Process the document and identify relevant clauses. |
-| 03 | 🧠 Understand | Translate complex terms into plain English. |
-| 04 | ⚠️ Evaluate | Highlight potential risks and important conditions. |
-| 05 | 💬 Prepare | Generate questions to discuss before signing. |
+<br/>
 
----
+- Revisit previously analyzed documents and clause explanations
+- Track risk scores over time
+- Search history and filter by risk category
 
-## 📱 Application Screens
+</details>
 
-LoanLens features a modern dark-mode fintech interface designed for clarity, accessibility, and ease of navigation.
+<details>
+<summary><b>⚙️ Profile and Security</b></summary>
 
-| Screen | Description |
+<br/>
+
+- Profile and subscription overview
+- Security and privacy settings
+- Document cache management and data-retention preferences
+- AI model information
+
+</details>
+
+<br/>
+
+## 📱 App screens
+
+A dark-mode fintech interface built for clarity, accessibility and fast navigation.
+
+| Screen | What it does |
 |---|---|
-| Analyze Document | Upload documents and start analysis. |
-| AI Analysis | Animated scanning and progress tracking. |
-| Explain Simply | Plain-English clause explanations. |
-| Ask Before You Sign | Interactive borrower checklist. |
-| History | Previous analyses and risk metrics. |
-| Profile | Account, security, and application settings. |
+| **Analyze Document** | Upload a file or paste text and start analysis |
+| **AI Analysis** | Animated scanning with progress tracking |
+| **Explain Simply** | Plain-English clause explanations |
+| **Ask Before You Sign** | Interactive borrower checklist |
+| **History** | Previous analyses and risk metrics |
+| **Profile** | Account, security and app settings |
 
-> **Screenshots:** Add actual application screenshots in the `screenshots/` directory and link them here.
+> 📸 Add screenshots to a `screenshots/` folder and link them here, for example in a table of three phone frames side by side.
 
----
+<img src="assets/divider.svg" width="100%" alt=""/>
 
-## 🛠️ Technology Stack
+## 🛠️ Tech stack
 
 | Technology | Purpose |
 |---|---|
-| React Native | Cross-platform mobile development |
-| Expo | Development and application tooling |
-| JavaScript | Application logic |
-| React Context API | Global state management |
-| React Native Animated | UI animations |
-| Expo Document Picker | Document selection |
-| Expo Image Picker | Image selection |
-| Expo Clipboard | Copy-to-clipboard functionality |
+| ⚛️ React Native | Cross-platform mobile development |
+| 🚀 Expo | Development and build tooling |
+| 🟨 JavaScript | Application logic |
+| 🧩 React Context API | Global state management |
+| 🎞️ React Native Animated | UI animations |
+| 📎 Expo Document Picker | Document selection |
+| 🖼️ Expo Image Picker | Image selection |
+| 📋 Expo Clipboard | Copy-to-clipboard |
 
----
-
-## 📂 Project Structure
+<details>
+<summary><b>📂 Project structure</b></summary>
 
 ```text
 loanlens-app/
-│
 ├── App.js
 ├── app.json
 ├── package.json
 ├── README.md
-│
+├── assets/                  # README animations
 └── src/
     ├── components/
     │   ├── BottomTabBar.js
@@ -148,13 +181,10 @@ loanlens-app/
     │   ├── QuestionItem.js
     │   ├── Stepper.js
     │   └── Toast.js
-    │
     ├── context/
     │   └── DocumentContext.js
-    │
     ├── data/
     │   └── mockDocuments.js
-    │
     ├── screens/
     │   ├── AIAnalysisScreen.js
     │   ├── AnalyzeDocumentScreen.js
@@ -162,134 +192,91 @@ loanlens-app/
     │   ├── ExplainSimplyScreen.js
     │   ├── HistoryScreen.js
     │   └── ProfileScreen.js
-    │
     └── theme/
         └── colors.js
 ```
 
----
+</details>
 
-## ⚙️ Getting Started
+<br/>
 
-Follow these steps to run LoanLens locally.
+## ⚡ Quick start
 
-### Prerequisites
-
-- Node.js v18 or higher
-- npm
-- Expo CLI / Expo tooling
-- Android Emulator, iOS Simulator, or Expo Go
-
-### 1. Clone the Repository
+**Prerequisites:** Node.js v18+, npm, Expo tooling, and an Android emulator, iOS simulator or Expo Go.
 
 ```bash
+# 1. Clone
 git clone https://github.com/YOUR_USERNAME/LoanLens.git
-```
-
-### 2. Navigate to the Project
-
-```bash
 cd LoanLens
-```
 
-### 3. Install Dependencies
-
-```bash
+# 2. Install
 npm install --legacy-peer-deps
-```
 
-### 4. Start the Application
-
-```bash
+# 3. Run
 npx expo start
 ```
 
-### Run on Specific Platforms
+| Platform | Command |
+|---|---|
+| 🌐 Web | `npm run web` |
+| 🤖 Android | `npm run android` |
+| 🍎 iOS | `npm run ios` |
 
-```bash
-# Web
-npm run web
+<img src="assets/divider.svg" width="100%" alt=""/>
 
-# Android
-npm run android
+## 🎯 The problem we solve
 
-# iOS
-npm run ios
-```
+Financial agreements are hard to read without specialist knowledge, which makes these easy to miss:
 
----
+- Unexpected charges and deductions
+- Late payment penalties
+- Automatic renewal conditions
+- Unfavorable contractual obligations
+- Important terms buried in lengthy documents
 
-## 🔐 Security & Privacy
+LoanLens replaces hours of squinting at fine print with a few minutes of clarity: the clauses that matter, what they mean, and what to ask.
 
-LoanLens is designed with privacy and responsible document handling in mind.
+## 🔐 Security and privacy
 
-Key design considerations include:
+- Careful handling of uploaded document content
+- Clear data-retention preferences
+- User control over locally cached documents
+- Transparency around how documents are analyzed
 
-- Secure handling of uploaded document content.
-- Clear data-retention preferences.
-- User control over locally cached documents.
-- Transparency around document analysis.
+> **Note:** security and encryption labels should only be enabled once the matching protections are implemented and verified.
 
-**Important:** Security labels and encryption claims should only be enabled when the corresponding protections are actually implemented and verified. AI-generated explanations are informational and should not replace professional legal or financial advice.
+## 🏆 Hackathon project
 
----
+Built to apply AI to a real-world financial literacy problem:
 
-## 🎯 Problem We Solve
+- Improve access to financial documents
+- Simplify complex legal terminology
+- Promote informed financial decisions
+- Demonstrate practical AI-assisted document analysis
+- Deliver an intuitive cross-platform mobile experience
 
-Financial agreements are often difficult to understand without specialized knowledge.
+## 🔮 Roadmap
 
-This can make it challenging to identify:
-
-- Unexpected charges and deductions.
-- Late payment penalties.
-- Automatic renewal conditions.
-- Unfavorable contractual obligations.
-- Important terms hidden in lengthy documents.
-
-### Our Solution
-
-LoanLens makes contract understanding more accessible by combining AI-assisted analysis with a user-friendly interface.
-
-Instead of spending hours interpreting complicated legal documents, users can quickly identify important clauses, understand their meaning, and prepare questions before making decisions.
-
----
-
-## 🏆 Hackathon Project
-
-LoanLens was developed as a hackathon project focused on applying Artificial Intelligence to a real-world financial literacy problem.
-
-### Project Objectives
-
-- Improve financial document accessibility.
-- Simplify complex legal terminology.
-- Promote informed financial decisions.
-- Demonstrate practical AI-assisted document analysis.
-- Build an intuitive cross-platform mobile experience.
-
----
-
-## 🔮 Future Enhancements
-
-- [ ] Advanced OCR for scanned contracts.
-- [ ] Multilingual contract explanations.
-- [ ] Real-time AI-powered document analysis.
-- [ ] Advanced clause comparison.
-- [ ] Downloadable detailed analysis reports.
-- [ ] More financial document categories.
-- [ ] Improved risk assessment and personalized insights.
-
----
+- [ ] Advanced OCR for scanned contracts
+- [ ] Multilingual contract explanations
+- [ ] Real-time AI-powered document analysis
+- [ ] Advanced clause comparison
+- [ ] Downloadable detailed analysis reports
+- [ ] More financial document categories
+- [ ] Improved risk assessment and personalized insights
 
 ## ⚠️ Disclaimer
 
-LoanLens provides AI-assisted informational insights for educational purposes. It does not provide certified legal, financial, or investment advice. Users should consult qualified professionals before making important contractual or financial decisions.
+LoanLens provides AI-assisted informational insights for educational purposes. It does not provide certified legal, financial or investment advice. Consult a qualified professional before making important contractual or financial decisions.
 
----
+<br/>
 
-<p align="center">
-  <strong>✦ LoanLens</strong>
-  <br/>
-  Making Every Contract Easier to Understand.
-  <br/><br/>
-  Built with ❤️ for a smarter financial future.
-</p>
+<div align="center">
+
+⭐ **If LoanLens helped you read the fine print, give it a star.** ⭐
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=4000&pause=1000&color=22C55E&center=true&vCenter=true&width=520&height=30&lines=Making+every+contract+easier+to+understand." alt="Footer tagline" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:8B5CF6,100:22C55E&section=footer&animation=twinkling" width="100%" alt=""/>
+
+</div>
