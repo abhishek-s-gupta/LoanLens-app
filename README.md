@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.svg" alt="LoanLens: understand every clause, protect every decision" width="100%"/>
+<img src="hero.svg" alt="LoanLens: understand every clause, protect every decision" width="100%"/>
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=A78BFA&center=true&vCenter=true&width=760&height=44&lines=Understand+every+clause.;Spot+hidden+fees+before+they+spot+you.;Turn+legalese+into+plain+English.;Walk+into+the+bank+with+the+right+questions." alt="Typing animation" />
@@ -11,7 +11,7 @@
 <img src="https://img.shields.io/badge/React%20Native-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
 <img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" />
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-<img src="https://img.shields.io/badge/AI--Assisted-8B5CF6?style=for-the-badge&logo=sparkles&logoColor=white" />
+<img src="https://img.shields.io/badge/AI--Assisted-8B5CF6?style=for-the-badge" />
 <img src="https://img.shields.io/badge/Hackathon-Project-22C55E?style=for-the-badge" />
 <img src="https://img.shields.io/badge/UI-Dark%20Fintech-0B0B1A?style=for-the-badge" />
 
@@ -26,7 +26,7 @@
 
 </div>
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+<img src="divider.svg" width="100%" alt=""/>
 
 ## 🚀 About
 
@@ -41,7 +41,7 @@ Loan agreements, insurance policies and credit card terms hide charges, penaltie
 ## 🧠 How it works
 
 <div align="center">
-  <img src="assets/pipeline.svg" alt="Upload, Analyze, Understand, Evaluate, Prepare" width="100%"/>
+  <img src="pipeline.svg" alt="Upload, Analyze, Understand, Evaluate, Prepare" width="100%"/>
 </div>
 
 <br/>
@@ -49,12 +49,12 @@ Loan agreements, insurance policies and credit card terms hide charges, penaltie
 ## 🎬 See it in action
 
 <div align="center">
-  <img src="assets/demo.svg" alt="A legal clause translated into plain English with a risk label" width="100%"/>
+  <img src="demo.svg" alt="A legal clause translated into plain English with a risk label" width="100%"/>
 </div>
 
 <br/>
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+<img src="divider.svg" width="100%" alt=""/>
 
 ## ✨ Features
 
@@ -147,7 +147,7 @@ A dark-mode fintech interface built for clarity, accessibility and fast navigati
 
 > 📸 Add screenshots to a `screenshots/` folder and link them here, for example in a table of three phone frames side by side.
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+<img src="divider.svg" width="100%" alt=""/>
 
 ## 🛠️ Tech stack
 
@@ -171,7 +171,6 @@ loanlens-app/
 ├── app.json
 ├── package.json
 ├── README.md
-├── assets/                  # README animations
 └── src/
     ├── components/
     │   ├── BottomTabBar.js
@@ -222,7 +221,7 @@ npx expo start
 | 🤖 Android | `npm run android` |
 | 🍎 iOS | `npm run ios` |
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+<img src="divider.svg" width="100%" alt=""/>
 
 ## 🎯 The problem we solve
 
